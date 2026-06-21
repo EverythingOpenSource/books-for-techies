@@ -37,8 +37,8 @@ Closing the distance between curiosity and access by sending books and resources
 
 -->
 
-## Names of Donors
-A special thank you to all donors and supporters
+#### A special thanks to all donors and supporters
+#### Donors
 - Abigail Dogbe
 - Anthony Shaw
 - Catherine Nelson
@@ -52,7 +52,7 @@ A special thank you to all donors and supporters
 - Reuven Lerner
 - Stephanie Molin
 
-## Names of Supporters
+#### Supporters
 - Amanda Casari
 - Al Sweigart
 - Cheuk Ting Ho
